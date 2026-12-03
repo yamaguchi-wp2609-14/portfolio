@@ -270,13 +270,6 @@ h3 {
     margin-bottom: var(--space-56);
 }
 
-.work-table {
-    width: 500px;
-    background-color: #ffffff;
-    padding-right: var(--space-20);
-    margin: 0 auto;
-
-}
 
 .work-h2 {
     border-left: 5px solid var(--color-bgc);
@@ -375,3 +368,24 @@ footer {
 }
 
 /* フッターここまで */
+
+/* ドロワーメニューここから */
+
+.g-nav.is-open {
+  display: block;
+}
+
+.g-nav {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.g-nav a {
+  display: block;
+  padding: 12px 16px;
+  color: var(--color-text-sub);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-bgc);
+}
+/* ドロワーメニューここまで */
