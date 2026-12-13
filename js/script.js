@@ -5,3 +5,4 @@ console.log(navBtn);
 navBtn.addEventListener('click', () => {
     drawer.classList.toggle('is-open');
 });
+

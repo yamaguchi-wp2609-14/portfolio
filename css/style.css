@@ -98,44 +98,28 @@ h3 {
     margin: 0 auto;
 }
 
-/* ＜backとnext＞の画像サイズと縦調整 */
-.arrow {
-    width: 16px;
-    height: 18px;
-    transform: translateY(-2px);
-}
 
 /* ＜backとnext＞配置設定 */
 .move {
     display: flex;
     gap: 300px;
-    color: var(--color-accent);
-    font-weight: var(--weight-b);
     justify-content: center;
     margin-top: var(--space-40);
 }
 
 /* マウス重ねたときの色変更設定 */
-.next a:hover {
-    color: var(--color-accent-sub);
-    border-bottom: 2px solid var(--color-accent-sub);
+.next:hover {
+    content: url("../images/next2.png");
 }
 
-.back a:hover {
-    color: var(--color-accent-sub);
-    border-bottom: 2px solid var(--color-accent-sub);
-}
-
-.contact-back a:hover {
-    color: var(--color-accent-sub);
-    border-bottom: 2px solid var(--color-accent-sub);
+.back:hover {
+    content: url("../images/back2.png");
 }
 
 /* 問い合わせページのbackやじるし位置設定 */
+.works-back,
 .contact-back {
-    color: var(--color-accent);
-    font-weight: var(--weight-b);
-    margin-left: 29%;
+    margin-left: 20%;
 }
 
 /* ヘッダーここから */
@@ -155,10 +139,16 @@ h3 {
 .g-nav li {
     flex-basis: 160px;
     height: 54px;
+    border-radius: 20px 20px 0 0;
+}
+
+.g-nav li a {
+    font-weight: bold;
+    width: 100%;
+    height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 20px 20px 0 0;
 }
 
 /* アクティブページの背景文字サイズ */
@@ -182,6 +172,7 @@ h3 {
     font-size: var(--text-24);
     font-weight: bold;
 }
+
 /* ヘッダーここまで */
 
 
@@ -226,6 +217,10 @@ h3 {
 /* 名前の太さ */
 .about-name {
     font-weight: var(--weight-m);
+    border-bottom: 2px solid var(--color-main);
+    text-align: center;
+    width: 70%;
+    margin: 0 auto;
 }
 
 /* 名前ローマ字サイズ */
@@ -250,7 +245,21 @@ h3 {
     grid-template-columns: repeat(3, 150px);
     gap: 20px 40px;
     justify-content: center;
+    margin: 0 auto;
 }
+
+/* アイコン画像サイズ */
+.skill-icons img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+}
+
+/* アイコン中央配置 */
+.skill-icons li {
+    text-align: center;
+}
+
 
 /* スキル一覧した余白 */
 .skill-h3-text {
@@ -268,17 +277,22 @@ h3 {
     margin-bottom: var(--space-56);
 }
 
+.work-table {
+    width: 50%;
+    max-width: 654px;
+    margin: 0 auto;
 
-.work-h2 {
-    border-left: 5px solid var(--color-bgc);
-    padding: var(--space-8);
-    letter-spacing: 0.3rem;
-    margin-bottom: var(--space-16);
 }
 
 .work-td1 {
-    padding-left: 16px;
+    width: 40%;
 }
+
+
+.work-h2 {
+    letter-spacing: 0.3rem;
+}
+
 
 .work-go {
     display: flex;
@@ -290,7 +304,6 @@ h3 {
 }
 
 .work-btn {
-    width: 150px;
     font-size: var(--space-20);
     padding: var(--space-8);
     background-color: var(--color-accent);
@@ -321,7 +334,7 @@ h3 {
 }
 
 /* メールアイコンのサイズと縦位置 */
-.mail-add {
+.mail-icon {
     width: 27px;
     height: 20px;
     transform: translateY(-7px);
@@ -332,6 +345,7 @@ h3 {
     font-size: var(--text-24);
     color: var(--color-text-sub);
 }
+
 /* contacここまで */
 
 /* ｗｏｒｋｓここから */
@@ -343,6 +357,7 @@ h3 {
 .works-sec p {
     text-align: center;
 }
+
 /* ｗｏｒｋｓここまで */
 
 /* フッター ここから*/
@@ -354,6 +369,7 @@ footer {
     background-color: var(--color-base);
     padding: 24.5px 0;
 }
+
 /* フッターここまで */
 
 /* ドロワーメニューここから */
@@ -366,6 +382,14 @@ footer {
 /* ドロワーメニューここまで */
 
 @media screen and (max-width: 980px) {
+    .g-nav li a:hover {
+        font-size: var(--text-20);
+    }
+
+    .this-page {
+        font-size: var(--text-20);
+    }
+
 
     .g-nav li {
         flex-basis: 120px;
@@ -378,23 +402,45 @@ footer {
         align-items: center;
     }
 
-    /* スキル　 */
-    .skill-icons {
-        display: grid;
-        grid-template-columns: repeat(2, 120px);
-        justify-items: center;
+    .work-btn {
+        font-size: var(--text-16);
     }
+
+
+
+    /* スキル　 */
+
+    .skill-icons {
+        grid-template-columns: repeat(2, minmax(0, 150px));
+        gap: 20px 5%;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+
+
+    /* 説明文中央配置 */
+    .skill-h3-text,
+    .works-text {
+        font-size: var(--text-14);
+        padding-left: 0;
+        text-align: center;
+
+    }
+
 }
+
+
 
 /* スマホここから */
 @media screen and (max-width: 768px) {
 
- /* 画面幅が768px以下になったらハンバーガーボタンを表示 */
+    /* 画面幅が768px以下になったらハンバーガーボタンを表示 */
     .header-logo {
         display: block;
         width: 220px;
         height: 35px;
-        margin: 20px auto 16px auto;    
+        margin: 20px auto 16px auto;
     }
 
     /* バーガーメニューの位置とサイズ */
@@ -406,23 +452,24 @@ footer {
         margin-right: 20px;
     }
 
- /* ドロワーメニューの配置基準 */
+    /* ドロワーメニューの配置基準 */
     .header-nav {
         position: relative;
         display: flex;
         justify-content: flex-end;
     }
- /* 画面幅が768px以下になったらグローバルナビ非表示とドロワーメニュー */
+
+    /* 画面幅が768px以下になったらグローバルナビ非表示とドロワーメニュー */
     .g-nav {
         display: none;
         position: absolute;
         top: 100%;
-        right: 0; 
+        right: 0;
         border-radius: 20px;
         background-color: #e5b09fcc;
     }
-    
- /* グローバルナビテキスト背景カラー文字サイズ */
+
+    /* グローバルナビテキスト背景カラー文字サイズ */
     .g-nav li {
         background-color: transparent;
         font-size: var(--text-16);
@@ -438,14 +485,16 @@ footer {
         width: 100%;
         height: 200px;
     }
- .main-name {
-    padding-bottom: var(--space-32);
-    font-size: var(--text-24);
-    margin: 0 auto var(--space-32);   
-}
-.top-text{
-    font-size: 12px;
-} 
+
+    .main-name {
+        padding-bottom: var(--space-32);
+        font-size: var(--text-24);
+        margin: 0 auto var(--space-32);
+    }
+
+    .top-text {
+        font-size: 12px;
+    }
 
     /* 共通設定　背景　角丸 */
     .index-main,
@@ -456,17 +505,91 @@ footer {
     }
 
     h3 {
-    font-size: var(--text-16);
-    margin-bottom: var(--space-16);
+        font-size: var(--text-16);
+        margin-bottom: var(--space-16);
+        text-align: center;
+
+    }
+
+    /* 名前紹介文の幅調整 */
+    .about-textme {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    /* 紹介文の文字サイズ調整 */
+    .about-text {
+        font-size: var(--text-14);
+        letter-spacing: 0.05em;
+        margin: 0 20px;
+    }
+
+
+    /* NextとBackボタン非表示にする。 */
+    .back,
+    .next {
+        display: none;
+    }
+
+
+
+    .work-go {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        font-size: var(--text-14);
+        font-weight: var(--weight-b);
+        margin: 67px 16px;
+    }
+
+    .skill-icons {
+        gap: 16px 5%;
+        width: 90%;
+    }
+
+    .skill-h3-text {
+        font-size: var(--text-12);
+        padding-left: 0;
+        margin: 0 16px;
+    }
+
+    .skill-h3-text {
+        padding-left: 16px;
+        text-align: left;
+    }
+
+    .works-text {
+        font-size: var(--text-12);
+        text-align: left;
+        padding-left: 0;
+        margin: 0 16px;
+    }
+
+    .contact-sec {
+        font-size: var(--text-14);
+        text-align: left;
+        padding-left: 0;
+        margin: 0 16px;
+    }
+
+    .contact-sec a {
+        font-size: var(--text-14);
+    }
+
+    .sp-hide {
+        display: none;
+    }
+
+    .mail {
+        display: flex;
+        justify-content: center;
+    }
+
+    .mail-icon {
+        width: 20px;
+        height: 17px;
+        transform: translateY(1px);
+    }
 }
-
-
-
-
-
-
-}
-
-
 
 /* スマホここまで */
