@@ -92,20 +92,20 @@ h2 {
 h3 {
     font-size: var(--text-20);
     margin-bottom: var(--space-16);
-    width: 65%;
-    max-width: 654px;
+    width: 80%;
+    max-width: 680px;
     border-bottom: 3px solid var(--color-main);
     margin: 0 auto;
 }
 
 
 /* ＜backとnext＞配置設定 */
-.move {
+/* .move {
     display: flex;
     gap: 300px;
     justify-content: center;
     margin-top: var(--space-40);
-}
+} */
 
 /* マウス重ねたときの色変更設定 */
 .next:hover {
@@ -272,25 +272,26 @@ h3 {
 }
 
 /* ワークス案内　ボタン文字位置設定 */
+.works-detail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.works-title{
+    margin-bottom: var(--space-20);
+}
 .works-text {
     padding-left: 17.7%;
     margin-bottom: var(--space-56);
 }
-
-.work-table {
-    width: 50%;
-    max-width: 654px;
-    margin: 0 auto;
-
+.works-name{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
 }
-
-.work-td1 {
-    width: 40%;
-}
-
-
-.work-h2 {
-    letter-spacing: 0.3rem;
+.work-detail-name{
+    display: flex;
+    gap: var(--space-16);
 }
 
 
@@ -359,6 +360,55 @@ h3 {
 }
 
 /* ｗｏｒｋｓここまで */
+
+/* 詳細ページここから */
+
+.work-info {
+   text-align: center; 
+   margin-bottom: var(--space-16);
+}
+
+/* 全体を真ん中に */
+.single-works{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-56);
+}
+
+/* 作品紹介説明欄　並び位置*/
+.work-detail{
+ display: flex;
+ flex-direction: column;
+ gap: var(--space-32);
+ margin-bottom: var(--space-56);
+}
+
+.work-duration,
+.work-content,
+.work-point,
+.work-spec,
+.work-tools{
+    font-size: var(--text-20);
+    font-weight: var(--weight-m);
+}
+.work-detail dd{
+     border-bottom: 2px solid var(--color-bgc);
+     padding-bottom: 10px;
+}
+
+.work-detail{
+    width: 65%;
+    text-align: left;
+    margin-left: 20%;
+}
+.bmi-img{
+border-radius: 20px;   
+width: 330px; 
+}
+
+/* 詳細ページここまで */
+
 
 /* フッター ここから*/
 /* 中央配置文字色上下余白 */
@@ -462,11 +512,12 @@ footer {
     /* 画面幅が768px以下になったらグローバルナビ非表示とドロワーメニュー */
     .g-nav {
         display: none;
+        color: var(--color-base);
         position: absolute;
         top: 100%;
         right: 0;
         border-radius: 20px;
-        background-color: #e5b09fcc;
+        background-color: #e5b09ff2;
     }
 
     /* グローバルナビテキスト背景カラー文字サイズ */
