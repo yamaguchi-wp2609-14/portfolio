@@ -272,24 +272,43 @@ h3 {
 }
 
 /* ワークス案内　ボタン文字位置設定 */
-.works-detail{
+.works-detail {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-.works-title{
-    margin-bottom: var(--space-20);
+
+.works-title {
+    font-size: var(--text-20);
+    font-weight: var(--weight-m);
+    margin-bottom: var(--space-32);
 }
+
+
+.work-card {
+    display: flex;
+    gap: var(--space-20);
+    margin-bottom: var(--space-20);
+    align-items: center;
+}
+
+.work-card-text {
+    display: flex;
+    flex-direction: column;
+}
+
 .works-text {
     padding-left: 17.7%;
     margin-bottom: var(--space-56);
 }
-.works-name{
+
+.works-name {
     display: flex;
     flex-direction: column;
     gap: var(--space-16);
 }
-.work-detail-name{
+
+.work-detail-name {
     display: flex;
     gap: var(--space-16);
 }
@@ -364,12 +383,12 @@ h3 {
 /* 詳細ページここから */
 
 .work-info {
-   text-align: center; 
-   margin-bottom: var(--space-16);
+    text-align: center;
+    margin-bottom: var(--space-16);
 }
 
 /* 全体を真ん中に */
-.single-works{
+.single-works {
     display: flex;
     flex-direction: column;
     text-align: center;
@@ -377,34 +396,36 @@ h3 {
 }
 
 /* 作品紹介説明欄　並び位置*/
-.work-detail{
- display: flex;
- flex-direction: column;
- gap: var(--space-32);
- margin-bottom: var(--space-56);
+.work-detail {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-32);
+    margin-bottom: var(--space-56);
 }
 
 .work-duration,
 .work-content,
 .work-point,
 .work-spec,
-.work-tools{
+.work-tools {
     font-size: var(--text-20);
     font-weight: var(--weight-m);
 }
-.work-detail dd{
-     border-bottom: 2px solid var(--color-bgc);
-     padding-bottom: 10px;
+
+.work-detail dd {
+    border-bottom: 2px solid var(--color-bgc);
+    padding-bottom: 10px;
 }
 
-.work-detail{
+.work-detail {
     width: 65%;
     text-align: left;
     margin-left: 20%;
 }
-.bmi-img{
-border-radius: 20px;   
-width: 330px; 
+
+.bmi-img {
+    border-radius: 20px;
+    width: 330px;
 }
 
 /* 詳細ページここまで */
@@ -614,6 +635,25 @@ footer {
         text-align: left;
         padding-left: 0;
         margin: 0 16px;
+    }
+
+    .work-card {
+        flex-direction: column;
+        gap: var(--space-8);
+        align-items: center;
+    }
+
+    .work-detail-name {
+        justify-content: center;
+    }
+
+    .work-card-text {
+        font-size: var(--text-14);
+        text-align: center;
+    }
+
+    .works-title {
+        text-align: center;
     }
 
     .contact-sec {
