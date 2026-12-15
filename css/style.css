@@ -133,7 +133,8 @@ h3 {
 .g-nav {
     display: flex;
     justify-content: flex-end;
-    gap: 1px
+    gap: 1px;
+
 }
 
 /* ナビメニューのタブの幅高さ文字配置 */
@@ -407,7 +408,8 @@ h3 {
 .work-content,
 .work-point,
 .work-spec,
-.work-tools {
+.work-tools,
+.work-h4 {
     font-size: var(--text-20);
     font-weight: var(--weight-m);
 }
@@ -511,7 +513,12 @@ footer {
         font-size: var(--text-20);
     }
 
-    /* 画面幅が768px以下になったらハンバーガーボタンを表示 */
+    /* スマホ表示時のページ幅調整 */
+    .inner-wrap,
+    .index-inner-wrap {
+        width: 90%;
+    }
+
     .header-logo {
         display: block;
         width: 220px;
@@ -559,7 +566,7 @@ footer {
     .g-nav.is-open {
         display: block;
         width: 100%;
-        height: 200px;
+        height: auto;
     }
 
     .main-name {
