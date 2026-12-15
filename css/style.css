@@ -71,10 +71,11 @@ body {
     min-height: 450px;
 }
 
+
 /* その他のページ　画面高さ */
+.contact-main
 .about-main,
-.skills-main,
-.contact-main {
+.skills-main {
     min-height: 100vh;
 }
 
@@ -86,6 +87,7 @@ h2 {
     letter-spacing: 0.05em;
     text-align: center;
     padding: var(--space-32) 0 var(--space-24);
+    margin-bottom: var(--space-42);
 }
 
 /* ｈ３見出しの文字設定　下線 */
@@ -95,17 +97,10 @@ h3 {
     width: 80%;
     max-width: 680px;
     border-bottom: 3px solid var(--color-main);
+    padding-left: 3%;
     margin: 0 auto;
 }
 
-
-/* ＜backとnext＞配置設定 */
-/* .move {
-    display: flex;
-    gap: 300px;
-    justify-content: center;
-    margin-top: var(--space-40);
-} */
 
 /* マウス重ねたときの色変更設定 */
 .next:hover {
@@ -205,7 +200,9 @@ h3 {
     justify-content: center;
     margin: var(--space-40) 0 80px;
 }
-
+.about-pro{
+    margin-bottom: 120px;
+}
 /* 画像サイズ表示位置 */
 .about-daifuku {
     width: 190px;
@@ -263,7 +260,8 @@ h3 {
 
 /* スキル一覧した余白 */
 .skill-h3-text {
-    padding-left: 17.7%;
+text-align: center;
+    /* align-items: center; */
     margin: 34px 0 20px;
 }
 
@@ -272,6 +270,8 @@ h3 {
 }
 
 /* ワークス案内　ボタン文字位置設定 */
+
+
 .works-detail {
     display: flex;
     flex-direction: column;
@@ -282,6 +282,7 @@ h3 {
     font-size: var(--text-20);
     font-weight: var(--weight-m);
     margin-bottom: var(--space-32);
+    
 }
 
 
@@ -298,8 +299,11 @@ h3 {
 }
 
 .works-text {
-    padding-left: 17.7%;
+    text-align: center;
     margin-bottom: var(--space-56);
+}
+.works-text-br{
+    display: none;
 }
 
 .works-name {
@@ -371,6 +375,7 @@ h3 {
 /* ｗｏｒｋｓここから */
 /* ワークｈ３の下余白設定 */
 .works-h3 {
+    
     margin-bottom: var(--space-16);
 }
 
@@ -493,10 +498,7 @@ footer {
     /* 説明文中央配置 */
     .skill-h3-text,
     .works-text {
-        font-size: var(--text-14);
-        padding-left: 0;
-        text-align: center;
-
+        font-size: var(--text-14);    
     }
 
 }
@@ -505,6 +507,8 @@ footer {
 
 /* スマホここから */
 @media screen and (max-width: 768px) {
+
+    h2{display: block;}
 
     /* 画面幅が768px以下になったらハンバーガーボタンを表示 */
     .header-logo {
@@ -619,22 +623,8 @@ footer {
         width: 90%;
     }
 
-    .skill-h3-text {
-        font-size: var(--text-12);
-        padding-left: 0;
-        margin: 0 16px;
-    }
-
-    .skill-h3-text {
-        padding-left: 16px;
-        text-align: left;
-    }
-
     .works-text {
         font-size: var(--text-12);
-        text-align: left;
-        padding-left: 0;
-        margin: 0 16px;
     }
 
     .work-card {
