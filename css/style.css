@@ -18,6 +18,7 @@
     --space-24: 24px;
     --space-32: 32px;
     --space-40: 40px;
+    --space-42: 42px;
     --space-56: 56px;
 
     /* フォントサイズ */
@@ -41,6 +42,7 @@ body {
     font-size: 16px;
     color: var(--color-text);
     line-height: 1.5;
+    line-break: strict;
     background-color: var(--color-bgc);
 }
 
@@ -52,6 +54,14 @@ body {
     margin: 0 auto;
 }
 
+/* h2ブラウザ版非表示にする */
+.about-h2,
+.works-h2,
+.skills-h2,
+.contact-h2 {
+    visibility: hidden;
+}
+
 /* TOPページだけ下に余白を追加 */
 .index-inner-wrap {
     margin-bottom: 16px;
@@ -61,7 +71,7 @@ body {
 .index-main,
 .about-main,
 .skills-main,
-.contact-main {
+.page-main {
     background-color: var(--color-base);
     border-radius: 20px 0 0 0;
 }
@@ -73,7 +83,7 @@ body {
 
 
 /* その他のページ　画面高さ */
-.contact-main
+.page-main,
 .about-main,
 .skills-main {
     min-height: 100vh;
@@ -93,7 +103,6 @@ h2 {
 /* ｈ３見出しの文字設定　下線 */
 h3 {
     font-size: var(--text-20);
-    margin-bottom: var(--space-16);
     width: 80%;
     max-width: 680px;
     border-bottom: 3px solid var(--color-main);
@@ -103,17 +112,14 @@ h3 {
 
 
 /* マウス重ねたときの色変更設定 */
-.next:hover {
-    content: url("../images/next2.png");
-}
+
 
 .back:hover {
     content: url("../images/back2.png");
 }
 
 /* 問い合わせページのbackやじるし位置設定 */
-.works-back,
-.contact-back {
+.works-back {
     margin-left: 20%;
 }
 
@@ -157,15 +163,9 @@ h3 {
     background-color: var(--color-main);
 }
 
-/* ナビメニューの文字太字 */
-.g-nav li a {
-    font-weight: bold;
-}
-
 /* ナビメニューのマウス乗せたときの文字サイズ */
 .g-nav li a:hover {
     font-size: var(--text-24);
-    font-weight: bold;
 }
 
 /* ヘッダーここまで */
@@ -198,11 +198,13 @@ h3 {
     display: flex;
     gap: var(--space-20);
     justify-content: center;
-    margin: var(--space-40) 0 80px;
+    margin: var(--space-42) 0 80px;
 }
-.about-pro{
-    margin-bottom: 120px;
+
+.about-pro {
+    margin-bottom: 80px;
 }
+
 /* 画像サイズ表示位置 */
 .about-daifuku {
     width: 190px;
@@ -220,10 +222,6 @@ h3 {
     margin: 0 auto;
 }
 
-/* 名前ローマ字サイズ */
-.about-names {
-    font-size: var(--text-12);
-}
 
 /* 自己紹介文配置調整 */
 .about-textme {
@@ -260,9 +258,8 @@ h3 {
 
 /* スキル一覧した余白 */
 .skill-h3-text {
-text-align: center;
-    /* align-items: center; */
-    margin: 34px 0 20px;
+    text-align: center;
+    padding: 34px 0 20px;
 }
 
 .skill-sec {
@@ -282,7 +279,7 @@ text-align: center;
     font-size: var(--text-20);
     font-weight: var(--weight-m);
     margin-bottom: var(--space-32);
-    
+
 }
 
 
@@ -300,10 +297,11 @@ text-align: center;
 
 .works-text {
     text-align: center;
-    margin-bottom: var(--space-56);
+    margin-bottom: 80px;
 }
-.works-text-br{
-    display: none;
+
+.work-title-text {
+    font-weight: var(--weight-b);
 }
 
 .works-name {
@@ -328,7 +326,7 @@ text-align: center;
 }
 
 .work-btn {
-    font-size: var(--space-20);
+    font-size: var(--text-20);
     padding: var(--space-8);
     background-color: var(--color-accent);
     color: var(--color-base);
@@ -352,10 +350,7 @@ text-align: center;
     margin: 70px 0;
 }
 
-/* 問い合わせページのバックの上余白 */
-.contact-back {
-    margin-top: 67px;
-}
+
 
 /* メールアイコンのサイズと縦位置 */
 .mail-icon {
@@ -375,13 +370,10 @@ text-align: center;
 /* ｗｏｒｋｓここから */
 /* ワークｈ３の下余白設定 */
 .works-h3 {
-    
-    margin-bottom: var(--space-16);
+    margin-bottom: var(--space-32);
 }
 
-.works-sec p {
-    text-align: center;
-}
+
 
 /* ｗｏｒｋｓここまで */
 
@@ -406,6 +398,9 @@ text-align: center;
     flex-direction: column;
     gap: var(--space-32);
     margin-bottom: var(--space-56);
+    width: 65%;
+    text-align: left;
+    margin-left: 20%;
 }
 
 .work-duration,
@@ -422,15 +417,12 @@ text-align: center;
     padding-bottom: 10px;
 }
 
-.work-detail {
-    width: 65%;
-    text-align: left;
-    margin-left: 20%;
-}
 
 .bmi-img {
     border-radius: 20px;
-    width: 330px;
+    width: 80%;
+    max-width: 330px;
+    height: auto;
 }
 
 /* 詳細ページここまで */
@@ -490,7 +482,7 @@ footer {
         grid-template-columns: repeat(2, minmax(0, 150px));
         gap: 20px 5%;
         width: 80%;
-        margin: 0 auto;
+
     }
 
 
@@ -498,7 +490,7 @@ footer {
     /* 説明文中央配置 */
     .skill-h3-text,
     .works-text {
-        font-size: var(--text-14);    
+        font-size: var(--text-14);
     }
 
 }
@@ -508,7 +500,16 @@ footer {
 /* スマホここから */
 @media screen and (max-width: 768px) {
 
-    h2{display: block;}
+    .about-h2,
+    .works-h2,
+    .skills-h2,
+    .contact-h2 {
+        visibility: visible;
+    }
+
+    h2 {
+        font-size: var(--text-20);
+    }
 
     /* 画面幅が768px以下になったらハンバーガーボタンを表示 */
     .header-logo {
@@ -553,7 +554,6 @@ footer {
 
     .g-nav li a:hover {
         font-size: 18px;
-        font-weight: bold;
     }
 
     .g-nav.is-open {
@@ -569,14 +569,14 @@ footer {
     }
 
     .top-text {
-        font-size: 12px;
+        font-size: var(--text-12);
     }
 
     /* 共通設定　背景　角丸 */
     .index-main,
     .about-main,
     .skills-main,
-    .contact-main {
+    .page-main {
         border-radius: 20px 20px 0 0;
     }
 
@@ -594,28 +594,42 @@ footer {
     }
 
     /* 紹介文の文字サイズ調整 */
+
     .about-text {
+        width: 80%;
+        max-width: 90%;
         font-size: var(--text-14);
         letter-spacing: 0.05em;
-        margin: 0 20px;
+        margin: 0 auto;
     }
 
 
-    /* NextとBackボタン非表示にする。 */
-    .back,
-    .next {
+    /* Backボタン非表示にする。 */
+    .back {
         display: none;
     }
 
-
+    .works-h3 {
+        margin-bottom: var(--space-8);
+    }
 
     .work-go {
-        display: flex;
-        flex-direction: column;
-        text-align: left;
+        text-align: center;
         font-size: var(--text-14);
-        font-weight: var(--weight-b);
         margin: 67px 16px;
+    }
+
+    .work-go-text {
+        font-size: var(--text-12);
+    }
+
+    .works-text,
+    .skill-h3-text {
+        width: 80%;
+        margin: 0 auto;
+        font-size: var(--text-12);
+        padding: var(--space-16) 0 var(--space-32);
+        text-align: left;
     }
 
     .skill-icons {
@@ -623,14 +637,22 @@ footer {
         width: 90%;
     }
 
-    .works-text {
-        font-size: var(--text-12);
+    /* 作品詳細ページの文字サイズ */
+    .work-info {
+        font-size: var(--text-14);
+    }
+
+    .work-detail dt {
+        font-size: var(--text-16);
+    }
+
+    .work-detail dd {
+        font-size: var(--text-14);
     }
 
     .work-card {
         flex-direction: column;
         gap: var(--space-8);
-        align-items: center;
     }
 
     .work-detail-name {
@@ -638,16 +660,17 @@ footer {
     }
 
     .work-card-text {
-        font-size: var(--text-14);
+        font-size: var(--text-12);
         text-align: center;
     }
 
     .works-title {
         text-align: center;
+        font-size: var(--text-16);
     }
 
     .contact-sec {
-        font-size: var(--text-14);
+        font-size: var(--text-12);
         text-align: left;
         padding-left: 0;
         margin: 0 16px;
