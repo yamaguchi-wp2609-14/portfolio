@@ -290,7 +290,13 @@ h3 {
     margin-bottom: var(--space-20);
     align-items: center;
 }
-
+.work-card img{
+ border: 3px solid var(--color-main);
+    border-radius: 5px;
+    background-size:contain;
+    width: 140px;
+    height: 105px;
+}
 .work-card-text {
     display: flex;
     flex-direction: column;
