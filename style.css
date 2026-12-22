@@ -292,7 +292,12 @@ h3 {
     margin-bottom: var(--space-32);
 
 }
-
+.works-my-title{
+    text-align: center;
+    margin-bottom: var(--space-8);
+    letter-spacing: 1rem;
+    font-weight: var(--weight-b);
+}
 
 .work-card {
     display: flex;
@@ -694,7 +699,11 @@ footer {
         text-align: center;
         font-size: var(--text-16);
     }
-
+    .works-my-title{
+        letter-spacing: 0.1rem;
+        font-size: var(--text-14);
+        font-weight: var(--weight-b);
+}
     .contact-sec {
         font-size: var(--text-12);
         padding-left: 0;
