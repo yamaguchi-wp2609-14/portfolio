@@ -34,15 +34,17 @@
     --weight-m: 500;
 
 }
+
 /* 404ページ設定 */
-.page404-text-box{
+.page404-text-box {
     max-width: 585px;
-  margin: 0 auto;
-  font-size: var(--text-16);
-  color: var(--color-text-sub);
-  font-weight: var(--weight-b);
-  line-height: 2.333;
+    margin: 0 auto;
+    font-size: var(--text-16);
+    color: var(--color-text-sub);
+    font-weight: var(--weight-b);
+    line-height: 2.333;
 }
+
 /* 404ここまで */
 
 /* 共通設定　 */
@@ -278,35 +280,43 @@ h3 {
 }
 
 /* ワークス案内　ボタン文字位置設定 */
+.works-title-sc {
+    margin-bottom: var(--space-32);
+}
 
+.works-my-title {
+    text-align: left;
+}
 
 .works-detail {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    max-width: calc(180px * 3 + var(--space-16) * 2);
+    margin: 0 auto;
 }
 
 .works-title {
+    text-align: center;
     font-size: var(--text-20);
     font-weight: var(--weight-m);
     margin-bottom: var(--space-32);
-
 }
 
 
 .work-card {
     display: flex;
-    gap: var(--space-20);
-    margin-bottom: var(--space-20);
+    flex-direction: column;
+    gap: var(--space-8);
+    margin-bottom: var(--space-8);
     align-items: center;
 }
-.work-card img{
- border: 3px solid var(--color-main);
+
+.work-card img {
+    border: 3px solid var(--color-main);
     border-radius: 5px;
-    background-size:contain;
-    width: 140px;
-    height: 105px;
+    background-size: contain;
+    width: 180px;
+    height: 120px;
 }
+
 .work-card-text {
     display: flex;
     flex-direction: column;
@@ -323,13 +333,13 @@ h3 {
 
 .works-name {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     gap: var(--space-16);
+    justify-content: center;
 }
 
 .work-detail-name {
     display: flex;
-    gap: var(--space-16);
 }
 
 
@@ -362,7 +372,7 @@ h3 {
     width: 80%;
     max-width: 330px;
     margin: 0 auto;
-    
+
 }
 
 /* お問い合わせテキスト文上限余白 */
@@ -370,7 +380,11 @@ h3 {
     margin: 70px 0;
 }
 
+.test {
+    display: block;
 
+    text-align: left;
+}
 
 /* メールアイコンのサイズと縦位置 */
 .mail-icon {
@@ -495,7 +509,10 @@ footer {
         font-size: var(--text-16);
     }
 
-
+    .work-card img {
+        width: 170px;
+        height: 110px;
+    }
 
     /* スキル　 */
 
@@ -623,7 +640,7 @@ footer {
 
     .about-text {
         width: 80%;
-        max-width: 90%;
+        /* max-width: 90%; */
         font-size: var(--text-14);
         letter-spacing: 0.05em;
         margin: 0 auto;
@@ -640,13 +657,23 @@ footer {
     }
 
     .work-go {
-        text-align: center;
+
         font-size: var(--text-14);
         margin: 67px 16px;
     }
 
     .work-go-text {
         font-size: var(--text-12);
+    }
+
+    .works-my-title {
+        text-align: center;
+        margin-bottom: var(--space-8);
+    }
+
+    .work-card img {
+        width: 140px;
+        height: 90px;
     }
 
     .works-text,
@@ -676,11 +703,6 @@ footer {
         font-size: var(--text-14);
     }
 
-    .work-card {
-        flex-direction: column;
-        gap: var(--space-8);
-    }
-
     .work-detail-name {
         justify-content: center;
     }
@@ -690,15 +712,18 @@ footer {
         text-align: center;
     }
 
+    .works-title-sc {
+        margin-bottom: var(--space-20);
+    }
+
     .works-title {
-        text-align: center;
         font-size: var(--text-16);
     }
 
     .contact-sec {
         font-size: var(--text-12);
         padding-left: 0;
-        
+
     }
 
     .contact-sec a {
