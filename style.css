@@ -34,6 +34,16 @@
     --weight-m: 500;
 
 }
+/* 404ページ設定 */
+.page404-text-box{
+    max-width: 585px;
+  margin: 0 auto;
+  font-size: var(--text-16);
+  color: var(--color-text-sub);
+  font-weight: var(--weight-b);
+  line-height: 2.333;
+}
+/* 404ここまで */
 
 /* 共通設定　 */
 /* フォント　文字　背景 */
