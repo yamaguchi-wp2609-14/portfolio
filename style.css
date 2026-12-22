@@ -380,12 +380,6 @@ h3 {
     margin: 70px 0;
 }
 
-.test {
-    display: block;
-
-    text-align: left;
-}
-
 /* メールアイコンのサイズと縦位置 */
 .mail-icon {
     width: 27px;
