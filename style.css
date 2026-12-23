@@ -284,10 +284,6 @@ h3 {
     margin-bottom: var(--space-32);
 }
 
-.works-my-title {
-    text-align: left;
-}
-
 .works-detail {
     max-width: calc(180px * 3 + var(--space-16) * 2);
     margin: 0 auto;
@@ -663,11 +659,6 @@ footer {
 
     .work-go-text {
         font-size: var(--text-12);
-    }
-
-    .works-my-title {
-        text-align: center;
-        margin-bottom: var(--space-8);
     }
 
     .work-card img {
