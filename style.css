@@ -115,11 +115,13 @@ h2 {
 /* ｈ３見出しの文字設定　下線 */
 h3 {
     font-size: var(--text-20);
+    font-weight: var(--weight-b);
     width: 80%;
     max-width: 680px;
     border-bottom: 3px solid var(--color-main);
     padding-left: 3%;
     margin: 0 auto;
+    letter-spacing: 0.2rem;
 }
 
 
@@ -286,11 +288,14 @@ h3 {
 
 .works-my-title {
     text-align: left;
+    letter-spacing: 0.2rem;
+    margin-bottom: var(--space-8);
 }
 
 .works-detail {
     max-width: calc(180px * 3 + var(--space-16) * 2);
     margin: 0 auto;
+    padding-bottom: var(--space-56);
 }
 
 .works-title {
