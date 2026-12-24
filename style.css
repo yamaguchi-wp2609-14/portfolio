@@ -272,7 +272,10 @@ h3 {
 /* スキル一覧した余白 */
 .skill-h3-text {
     text-align: center;
-    padding: 34px 0 20px;
+    padding: 20px 0 8px;
+}
+.skill-h3-get{
+    padding-bottom: var(--space-56);
 }
 
 .skill-sec {
@@ -622,7 +625,6 @@ footer {
         font-size: var(--text-16);
         margin-bottom: var(--space-16);
         text-align: center;
-
     }
 
     /* 名前紹介文の幅調整 */
