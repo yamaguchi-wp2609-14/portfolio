@@ -86,7 +86,6 @@ body {
 .page-main {
     background-color: var(--color-base);
     border-radius: 20px 0 0 0;
-    box-shadow: 0 0 2px 2px var(--color-base);
 }
 
 /* TOPページ　の画面高さ */
@@ -148,7 +147,7 @@ h3 {
 .g-nav {
     display: flex;
     justify-content: flex-end;
-    gap: 2px;
+    gap: 1px;
 
 }
 
@@ -158,6 +157,7 @@ h3 {
     height: 54px;
     border-radius: 20px 20px 0 0;
 }
+
 .g-nav li a {
     font-weight: bold;
     width: 100%;
@@ -171,13 +171,11 @@ h3 {
 .this-page {
     background-color: var(--color-base);
     font-size: var(--text-24);
-    box-shadow: 0px 0px 2px 2px var(--color-base);
 }
 
 /* アクティブじゃないページの背景 */
 .another-page {
     background-color: var(--color-main);
-    box-shadow: 0px -3px 2px 0.5px var(--color-main);
 }
 
 
@@ -344,14 +342,15 @@ h3 {
 .work-title-text {
     font-weight: var(--weight-b);
 }
-.test{
-    text-align: center;
-}
+
+
+
 .works-name {
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-16);
-    justify-content: center;
+
+    justify-content: flex-start;
 }
 
 .work-detail-name {
@@ -483,7 +482,7 @@ footer {
     color: var(--color-main);
     background-color: var(--color-base);
     padding: 24.5px 0;
-      box-shadow: 0 0 2px 2px var(--color-base);
+    box-shadow: 0 0 2px 2px var(--color-base);
 }
 
 /* フッターここまで */
@@ -525,6 +524,10 @@ footer {
     .work-card img {
         width: 170px;
         height: 110px;
+    }
+
+    .works-detail {
+        max-width: calc(170px * 2 + var(--space-16));
     }
 
     /* スキル　 */
@@ -687,6 +690,10 @@ footer {
     .work-card img {
         width: 140px;
         height: 90px;
+    }
+
+    .works-detail {
+        max-width: calc(140px * 2 + var(--space-16));
     }
 
     .works-text,
