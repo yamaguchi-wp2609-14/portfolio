@@ -115,11 +115,13 @@ h2 {
 /* ｈ３見出しの文字設定　下線 */
 h3 {
     font-size: var(--text-20);
+    font-weight: var(--weight-b);
     width: 80%;
     max-width: 680px;
     border-bottom: 3px solid var(--color-main);
     padding-left: 3%;
     margin: 0 auto;
+    letter-spacing: 0.2rem;
 }
 
 
@@ -220,10 +222,12 @@ h3 {
 
 /* 画像サイズ表示位置 */
 .about-daifuku {
-    width: 190px;
-    height: 222px;
+    width: 200px;
+    height: 240px;
     object-fit: cover;
     object-position: 0 80%;
+    transform: translateY(35px);
+    border-radius: 5px;
 }
 
 /* 名前の太さ */
@@ -289,11 +293,14 @@ h3 {
 
 .works-my-title {
     text-align: left;
+    letter-spacing: 0.2rem;
+    margin-bottom: var(--space-8);
 }
 
 .works-detail {
     max-width: calc(180px * 3 + var(--space-16) * 2);
     margin: 0 auto;
+    padding-bottom: var(--space-56);
 }
 
 .works-title {
@@ -358,6 +365,7 @@ h3 {
 .work-btn {
     font-size: var(--text-20);
     padding: var(--space-8);
+    border-radius: 5px;
     background-color: var(--color-accent);
     color: var(--color-base);
     margin: 0 auto;
